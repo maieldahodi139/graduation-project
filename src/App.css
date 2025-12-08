@@ -1,0 +1,103 @@
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+
+.logo {
+  height: 6em;
+  padding: 1.5em;
+  will-change: filter;
+  transition: filter 300ms;
+}
+.logo:hover {
+  filter: drop-shadow(0 0 2em #646cffaa);
+}
+.logo.react:hover {
+  filter: drop-shadow(0 0 2em #61dafbaa);
+}
+
+@keyframes logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  a:nth-of-type(2) .logo {
+    animation: logo-spin infinite 20s linear;
+  }
+}
+
+.card {
+  padding: 2em;
+}
+
+.read-the-docs {
+  color: #888;
+}
+/* SIDEBAR BASE */
+.sidebar-bg {
+  background-color: #003D73; /* الأزرق الرسمي */
+}
+
+
+:root {
+  --cmwu-navy:   #004577;
+  --cmwu-primary:#007FCB;
+  --cmwu-light:  #E9F5FF;
+  --cmwu-muted:  #C5D7EB;
+}
+
+/* خلفية الـ sidebar */
+.sidebar-bg {
+  background-color: var(--cmwu-navy);
+}
+
+/* العنصر الأساسي في القائمة */
+.menu-item {
+  @apply flex items-center gap-3 px-3 py-2 rounded-lg text-sm transition-colors duration-200;
+}
+
+/* الحالة العادية */
+.menu-item-inactive {
+  color: #E3F2FD;
+  background-color: transparent;
+}
+
+/* الحالة النشطة (المختارة) */
+.menu-item-active {
+  color: #ffffff;
+  background: linear-gradient(90deg, #00538F, #007FCB);
+}
+
+/* الأيقونة */
+.menu-item-icon-size {
+  @apply w-5 h-5 flex items-center justify-center;
+}
+
+/* نص العنصر */
+.menu-item-text {
+  @apply text-sm font-medium;
+}
+
+/* عناصر الدروب داون */
+.menu-dropdown-item {
+  @apply text-sm transition-colors duration-150;
+}
+
+.menu-dropdown-item-inactive {
+  color: #E3F2FD;
+  opacity: 0.8;
+}
+
+.menu-dropdown-item-active {
+  color: #ffffff;
+  font-weight: 500;
+}
+
+
